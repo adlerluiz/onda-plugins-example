@@ -14,3 +14,7 @@ Each plugin is a folder with two files: `manifest.json` and `index.js`.
 - [Build your first plugin](https://github.com/adlerluiz/onda/wiki/Getting-Started)
 - [Plugin API reference](https://github.com/adlerluiz/onda/wiki/API-Reference)
 - [Limits and security](https://github.com/adlerluiz/onda/wiki/Limits-and-Security)
+
+## License
+
+[MIT](LICENSE). You can copy, change and use these examples in your own plugins, including closed-source ones, as long as you keep the copyright notice.
