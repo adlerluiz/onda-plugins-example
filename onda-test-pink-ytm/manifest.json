@@ -1,0 +1,13 @@
+{
+  "id": "onda-test-pink-ytm",
+  "name": "Test: Pink YouTube Music",
+  "version": "1.0.0",
+  "author": "Onda Team",
+  "description": "Test plugin: turns the YouTube Music page background pink. Toggle it from the actions menu.",
+  "entry": "index.js",
+  "permissions": [
+    "sources",
+    "ui",
+    "storage"
+  ]
+}
